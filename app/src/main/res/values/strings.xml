@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Название приложения -->
+    <string name="app_name">Генератор чисел</string>
+
+    <!-- Тексты для интерфейса -->
+    <string name="default_text">Нажмите кнопку</string>
+    <string name="button_text">Сгенерировать число</string>
+    <string name="result_text">Выпало: %d</string>
+    <string name="image_description">Игральный кубик</string>
+</resources>
